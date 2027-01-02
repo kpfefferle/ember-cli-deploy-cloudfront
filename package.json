@@ -41,8 +41,5 @@
   "engines": {
     "node": ">= 20.19"
   },
-  "ember-addon": {},
-  "volta": {
-    "node": "20.19.1"
-  }
+  "ember-addon": {}
 }

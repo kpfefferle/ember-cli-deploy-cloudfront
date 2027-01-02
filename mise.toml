@@ -1,0 +1,5 @@
+# Toolchain pins for local dev and CI (jdx/mise-action).
+# Node is pinned to the minimum version supported in package.json "engines".
+[tools]
+node = "20.19"
+pnpm = "10"
