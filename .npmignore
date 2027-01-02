@@ -3,17 +3,20 @@
 /tmp/
 
 # misc
+/.claude/
 /.editorconfig
 /.env*
 /.eslintcache
-/.eslintrc.js
 /.git/
 /.github/
 /.gitignore
 /.prettierignore
 /.prettierrc.js
+/.release-it.json
 /.watchmanconfig
 /CONTRIBUTING.md
+/RELEASE.md
+/eslint.config.js
 /mise.toml
 /tests/
 /yarn-error.log
