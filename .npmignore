@@ -14,6 +14,7 @@
 /.prettierrc.js
 /.watchmanconfig
 /CONTRIBUTING.md
+/mise.toml
 /tests/
 /yarn-error.log
 /yarn.lock
