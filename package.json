@@ -39,7 +39,7 @@
     "prettier": "^3.9.5"
   },
   "engines": {
-    "node": ">= 20.19"
+    "node": ">= 22"
   },
   "ember-addon": {}
 }
